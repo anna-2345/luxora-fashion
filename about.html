@@ -1,1 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>About Us | Luxora Fashion</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f1e8;
+    color: #29231c;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #fffaf3;
+    border-bottom: 1px solid #d8a943;
+}
+
+.logo {
+    color: #a47b28;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29231c;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b38a36;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: #29231c;
+    color: white;
+}
+
+.hero p {
+    color: #d8a943;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+    margin: 15px;
+}
+
+.content {
+    max-width: 1050px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.content h2 {
+    color: #a47b28;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.content p {
+    line-height: 1.9;
+    color: #665b4d;
+    font-size: 16px;
+}
+
+.story {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #fffaf3;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #e2cfaa;
+}
+
+.card h3 {
+    color: #a47b28;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.closing {
+    text-align: center;
+    background: #29231c;
+    color: white;
+    padding: 60px 20px;
+}
+
+.closing h2 {
+    color: #d8a943;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+footer {
+    background: #090909;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LUXORA</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>WELCOME TO OUR WORLD</p>
+    <h1>About Luxora</h1>
+    <p>Wear Your Confidence.</p>
+</section>
+
+<main class="content">
+
+    <section class="story">
+        <h2>Our Story</h2>
+
+        <p>
+            Welcome to Luxora Fashion, where elegance meets
+            individuality. We believe fashion is more than
+            clothing. It is a way to express personality,
+            confidence and creativity.
+        </p>
+
+        <p>
+            Our vision is to create a fashion destination
+            where people can discover clothing, shoes,
+            handbags, jewellery and accessories that
+            complement their unique styles.
+        </p>
+    </section>
+
+    <h2 style="text-align:center;">What Defines Luxora</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>
+                To inspire confidence through beautiful
+                fashion choices and an enjoyable shopping
+                experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>
+                To grow into a recognised fashion destination
+                connecting style lovers around the world.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Our Values</h3>
+            <p>
+                Elegance, creativity, customer care,
+                individuality and confidence guide our brand.
+            </p>
+        </div>
+
+    </div>
+
+    <section style="margin-top:65px;text-align:center;">
+        <h2>Why Choose Luxora?</h2>
+
+        <p>
+            ✦ Fashion for different styles and occasions.
+        </p>
+
+        <p>
+            ✦ Clothing, shoes, handbags and accessories.
+        </p>
+
+        <p>
+            ✦ A passion for elegance and individuality.
+        </p>
+
+        <p>
+            ✦ A vision for worldwide fashion shopping.
+        </p>
+    </section>
+
+</main>
+
+<section class="closing">
+    <h2>Your Style. Your Confidence. Your Luxora.</h2>
+
+    <p>
+        Discover fashion that celebrates who you are.
+    </p>
+
+    <a href="shop.html"
+       style="display:inline-block;background:#d8a943;
+       color:#29231c;padding:15px 30px;
+       text-decoration:none;font-weight:bold;margin-top:15px;">
+       EXPLORE OUR SHOP
+    </a>
+</section>
+
+<footer>
+    © 2026 Luxora Fashion | Wear Your Confidence.
+</footer>
+
+</body>
+</html>
