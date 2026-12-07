@@ -1,1 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Explore Categories | Luxora Fashion</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f1e8;
+    color: #29231c;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #fffaf3;
+    border-bottom: 1px solid #d8a943;
+}
+
+.logo {
+    color: #a47b28;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29231c;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b38a36;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 55px;
+}
+
+.hero p {
+    color: #a47b28;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero .intro {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #665b4d;
+}
+
+.categories {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category {
+    background: #fffaf3;
+    border: 1px solid #e2cfaa;
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.category:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #0002;
+}
+
+.category img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.category h2 {
+    color: #a47b28;
+    margin-top: 20px;
+}
+
+.category p {
+    padding: 0 18px;
+    line-height: 1.6;
+    color: #665b4d;
+}
+
+.category a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 22px;
+    background: #b38a36;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.category a:hover {
+    background: #29231c;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 30px;
+    text-align: center;
+    background: #29231c;
+    color: #f8f1e8;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+@media(max-width: 500px) {
+    .categories {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LUXORA</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="categories.html">Categories</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>THE WORLD OF LUXORA</p>
+
+    <h1>Explore Your Style</h1>
+
+    <div class="intro">
+        Discover fashion that celebrates your individuality.
+        Explore our carefully selected categories and find
+        beautiful styles for every moment.
+    </div>
+</section>
+
+<section class="categories">
+
+    <div class="category">
+        <img src="elegant-evening-dress.png" alt="Women's Fashion">
+        <h2>Women's Fashion</h2>
+        <p>Discover elegant outfits and timeless styles for every occasion.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+    <div class="category">
+        <img src="modern-casual-shirt.png" alt="Men's Fashion">
+        <h2>Men's Fashion</h2>
+        <p>Explore modern clothing designed for effortless confidence.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+    <div class="category">
+        <img src="little-explorer-set.png" alt="Kids Fashion">
+        <h2>Kids' Fashion</h2>
+        <p>Find adorable and comfortable styles for little adventurers.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+    <div class="category">
+        <img src="everyday-sneakers.png" alt="Shoes">
+        <h2>Shoes</h2>
+        <p>Step out in style with fashionable everyday footwear.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+    <div class="category">
+        <img src="signature-handbag.png" alt="Handbags">
+        <h2>Handbags</h2>
+        <p>Complete your look with beautiful and stylish bags.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+    <div class="category">
+        <img src="gold-tone-jewellery-set.png" alt="Jewellery">
+        <h2>Jewellery & Accessories</h2>
+        <p>Add elegance and personality to every outfit.</p>
+        <a href="shop.html">EXPLORE</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Luxora Fashion | Wear Your Confidence.
+</footer>
+
+</body>
+</html>
