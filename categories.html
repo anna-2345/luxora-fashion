@@ -154,6 +154,53 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+    .extra-section {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.extra-section h2 {
+    font-size: 32px;
+    color: #a47b28;
+    margin-bottom: 15px;
+}
+
+.extra-section .description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #665b4d;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.detail-card {
+    background: #fffaf3;
+    padding: 30px 20px;
+    border: 1px solid #e2cfaa;
+}
+
+.detail-card h3 {
+    color: #a47b28;
+    margin-bottom: 12px;
+}
+
+.detail-card p {
+    color: #665b4d;
+    line-height: 1.7;
+}
+
+@media(max-width:750px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
 </style>
 </head>
 
@@ -228,7 +275,56 @@ footer {
     </div>
 
 </section>
+?:::
+    <section class="extra-section">
+    <h2>Fashion for Every Occasion</h2>
+    <p class="description">
+        From everyday comfort to unforgettable celebrations,
+        Luxora brings you fashion for every moment of your life.
+    </p>
 
+    <div class="detail-grid">
+        <div class="detail-card">
+            <h3>Everyday Style</h3>
+            <p>Discover comfortable and stylish outfits for shopping, relaxing and everyday activities.</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>Work & Business</h3>
+            <p>Look confident and elegant with fashionable outfits suitable for professional occasions.</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>Special Occasions</h3>
+            <p>Make every celebration memorable with beautiful outfits, shoes, handbags and accessories.</p>
+        </div>
+    </div>
+</section>
+
+<section class="extra-section">
+    <h2>The Luxora Promise</h2>
+    <p class="description">
+        We believe fashion should make everyone feel confident,
+        comfortable and unique.
+    </p>
+
+    <div class="detail-grid">
+        <div class="detail-card">
+            <h3>✦ Style & Elegance</h3>
+            <p>Explore fashion choices designed to help you express your individuality.</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>✦ Worldwide Style</h3>
+            <p>Our vision is to bring beautiful fashion within reach of customers around the world.</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>✦ Customer Care</h3>
+            <p>We value every customer and aim to make your shopping experience enjoyable.</p>
+        </div>
+    </div>
+</section>
 <footer>
     © 2026 Luxora Fashion | Wear Your Confidence.
 </footer>
