@@ -1,1 +1,299 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Luxora Fashion</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f1e8;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #d8a943;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d8a943;
+}
+
+.hero {
+    background: linear-gradient(#000b, #000b),
+    url('luxora-welcome-bg.png') center/cover;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    color: #d8a943;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h2 {
+    color: #b38a36;
+    font-size: 30px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 30px;
+}
+
+.contact-info, .contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.contact-info h3, .contact-form h3 {
+    color: #b38a36;
+    margin-top: 0;
+}
+
+.info-item {
+    margin: 25px 0;
+    line-height: 1.7;
+}
+
+.info-item strong {
+    display: block;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.contact-info a {
+    color: #a77c25;
+    text-decoration: none;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button {
+    background: #b38a36;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #92702c;
+}
+
+.note {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 60px;
+}
+
+footer span {
+    color: #d8a943;
+}
+
+@media(max-width: 750px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LUXORA</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="bookings.html">Bookings</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>CONTACT US</h1>
+    <p>We would love to hear from you.</p>
+    <p>Questions, orders or enquiries? The Luxora team is here to help.</p>
+</section>
+
+<div class="container">
+
+    <div class="heading">
+        <h2>Get In Touch</h2>
+        <p>Connect with Luxora Fashion. Your satisfaction matters to us.</p>
+    </div>
+
+    <div class="contact-layout">
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+
+            <div class="info-item">
+                <strong>✉ Email Address</strong>
+                <a href="mailto:YOUR-EMAIL@example.com">
+                    YOUR-EMAIL@example.com
+                </a>
+            </div>
+
+            <div class="info-item">
+                <strong>☎ Phone / WhatsApp</strong>
+                <p>Contact us using our business phone number.</p>
+                <p>Add your business number here.</p>
+            </div>
+
+            <div class="info-item">
+                <strong>⌖ Location</strong>
+                <p>Githurai 45, Kenya</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Worldwide Shopping</strong>
+                <p>We welcome enquiries from customers around the world.</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send Us A Message</h3>
+
+            <form onsubmit="event.preventDefault(); alert('Thank you for contacting Luxora Fashion! This demonstration form does not send your message yet. Please use the contact details provided.');">
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Subject</label>
+                <select required>
+                    <option value="">Choose an enquiry</option>
+                    <option>Product Enquiry</option>
+                    <option>Order Support</option>
+                    <option>Shipping Information</option>
+                    <option>Wholesale Enquiry</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Your Message</label>
+                <textarea placeholder="Write your message here..." required></textarea>
+
+                <button type="submit">SEND MESSAGE</button>
+
+                <p class="note">
+                    This is a demonstration form. It does not send messages yet.
+                    Contact details can be added to connect it to your business email.
+                </p>
+
+            </form>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p><span>LUXORA FASHION</span></p>
+    <p>Wear Your Confidence.</p>
+    <p>© 2026 Luxora Fashion. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
