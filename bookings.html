@@ -175,36 +175,39 @@ footer {
 
     <div class="booking-box">
 
-        <form onsubmit="event.preventDefault(); alert('Thank you for your enquiry! Please contact Luxora directly to complete your booking. The form is currently a demonstration and does not send your details.');">
+      <form action="https://formsubmit.co/awamuyu78@gmail.com" method="POST">
 
-            <label>Full Name</label>
-            <input type="text" placeholder="Enter your full name" required>
+    <input type="hidden" name="_subject" value="New Luxora Fashion Booking Enquiry">
+    <input type="hidden" name="_template" value="table">
 
-            <label>Email Address</label>
-            <input type="email" placeholder="Enter your email address" required>
+    <label>Full Name</label>
+    <input type="text" name="Full Name" placeholder="Enter your full name" required>
 
-            <label>Phone Number</label>
-            <input type="tel" placeholder="Enter your phone number" required>
+    <label>Email Address</label>
+    <input type="email" name="Email" placeholder="Enter your email address" required>
 
-            <label>Type of Enquiry</label>
-            <select required>
-                <option value="">Select an enquiry type</option>
-                <option>Personal Styling</option>
-                <option>Product Enquiry</option>
-                <option>Bulk / Wholesale Enquiry</option>
-                <option>Custom Order</option>
-                <option>Other</option>
-            </select>
+    <label>Phone Number</label>
+    <input type="tel" name="Phone Number" placeholder="Enter your phone number" required>
 
-            <label>Preferred Date</label>
-            <input type="date">
+    <label>Type of Enquiry</label>
+    <select name="Enquiry Type" required>
+        <option value="">Select an enquiry type</option>
+        <option>Personal Styling</option>
+        <option>Product Enquiry</option>
+        <option>Bulk / Wholesale Enquiry</option>
+        <option>Custom Order</option>
+        <option>Other</option>
+    </select>
 
-            <label>Your Message</label>
-            <textarea placeholder="Tell us more about your enquiry..." required></textarea>
+    <label>Preferred Date</label>
+    <input type="date" name="Preferred Date">
 
-            <button type="submit">SUBMIT ENQUIRY</button>
+    <label>Your Message</label>
+    <textarea name="Message" placeholder="Tell us more about your enquiry..." required></textarea>
 
-        </form>
+    <button type="submit">SUBMIT ENQUIRY</button>
+
+</form>
 
     </div>
 
